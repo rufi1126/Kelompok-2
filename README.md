@@ -40,7 +40,7 @@ Proses penyiapan dan verifikasi infrastruktur dilakukan dengan tahapan berikut:
 
 ## 📸 4. Bukti Implementasi Infrastruktur
 
-> **Catatan:** Hapus baris ini dan seret (*drag & drop*) file *screenshot* kalian tepat di bawah ini saat mengedit di GitHub!
+> ![Bukti Implementasi Infrastruktur](./bukti-infrastruktur.png)
 
 * **Kiri (Terminal):** Verifikasi status seluruh kontainer Docker (`docker ps`) dan pembuatan topik `transaksi-ecommerce` pada Apache Kafka.
 * **Kanan (Browser):** Antarmuka Web UI Hadoop HDFS NameNode dalam status aktif pada `http://localhost:9870`.
