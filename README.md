@@ -4,7 +4,7 @@
 
 | No | Nama Lengkap | NIM |
 | :--- | :--- | :--- |
-| 1 | **Muhammad Ma'rufil Kurhi** | ISI_NIM_KAMU |
+| 1 | **Muhammad Ma'rufil Kurhi** | 241552010002 |
 | 2 | **Muhammad Rafi Akbar** | 241552010008 |
 
 **Tanggal:** 30 November 2026
