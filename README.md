@@ -2,10 +2,10 @@
 
 **Midterm Stage Update 1: Perancangan Arsitektur dan Penyiapan Infrastruktur Lokal**
 
-## 👥 Anggota Tim
-
-* **Ma'rufil**
-* **Rafi**
+| No | Nama Lengkap | NIM |
+| :--- | :--- | :--- |
+| 1 | **Muhammad Ma'rufil Kurhi** | ISI_NIM_KAMU |
+| 2 | **Muhammad Rafi Akbar** | 241552010008 |
 
 **Tanggal:** 30 November 2026
 
